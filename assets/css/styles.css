@@ -1,5 +1,6 @@
 @import url("https://fonts.googleapis.com/css2?family=Calistoga&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
 
+/*GLOBAL*/
 * {
   margin: 0;
   padding: 0;
@@ -100,6 +101,57 @@ header .menu-icon div {
   background-color: #fff;
 }
 
+/*HERO*/
+
+.hero .container {
+  display: flex;
+}
+
+.hero .leftside,
+.hero .rightside {
+  flex: 1;
+}
+
+.hero .leftside {
+  padding-bottom: 150px;
+}
+
+.hero .rightside {
+  text-align: center;
+}
+
+.hero .rightside img {
+  width: auto;
+  height: 600px;
+}
+
+.hero h1 {
+  font-family: "Calistoga";
+  font-size: 70px;
+  line-height: 74px;
+  margin-top: 50px;
+}
+
+.hero p {
+  font-size: 20px;
+  line-height: 26px;
+  margin: 40px 0;
+}
+
+.hero .button {
+  display: inline-block;
+  background-color: #fe6a0f;
+  font-weight: 500;
+  color: #fff;
+  padding: 15px 80px;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+.hero .button:hover {
+  opacity: 0.8;
+}
+
 @media (max-width: 820px) {
   header nav {
     display: none;
@@ -107,5 +159,27 @@ header .menu-icon div {
 
   header .menu {
     display: flex;
+  }
+
+  .hero .container {
+    flex-direction: column;
+  }
+
+  .hero .leftside {
+    text-align: center;
+    padding-bottom: 40px;
+  }
+
+  .hero .rightside {
+    padding-bottom: 50px;
+  }
+
+  .hero .rightside img {
+    height: 300px;
+  }
+
+  .hero h1 {
+    font-size: 40px;
+    line-height: 50px;
   }
 }
